@@ -55,3 +55,131 @@ a{
     width: 20px;
     height: 20px;
 }
+.conteiner2{
+    width: 100%;
+    height: 800px;
+    background-color: #E8E8E8;
+}
+.asist2{
+    padding: 70px 150px;
+}
+.text2{
+    margin-top: 100px;
+    font-size: 60px;
+    font-weight: 600;
+}
+.text3{
+    font-size: 22px;
+    margin-top: 30px;
+    line-height: 30px;
+    color: #1D1C1CB2;
+}
+.flex2{
+    display: flex;
+}
+.relative{
+    position: relative;
+}
+.img1{
+    bottom: 370px;
+    right: 100px;
+    color: grey;
+    position: absolute;
+}
+.knop1{
+    bottom: 90px;
+    right: 300px;
+    position: absolute;
+    width: 400px;
+    height: 270px;
+    background-color: #D0D0D0;
+}
+.text4{
+    font-size: 30px;
+    color: white;
+    font-weight: 600;
+    margin-left: 40px;
+    margin-top: 60px;
+}
+.text5{
+    color: white;
+    margin-top: 20px;
+    margin-left: 40px;
+    font-size: 20px;
+}
+.text6{
+    color: white;
+    display: flex;
+    align-items: center;
+    margin-left: 40px;
+    margin-top: 30px;
+}
+.text7{
+    font-size: 23px;
+    color: white;
+    font-weight: 600;
+    margin-left: 60px;
+}
+.img2{
+    bottom: -250px;
+    right: 270px;
+    width: 600px;
+    position: absolute;
+}
+.img3{
+    position: absolute;
+    bottom: -50px;
+    right: 700px;
+}
+.conteiner3{
+    width: 100%;
+    height: 850px;
+}
+.asist3{
+    padding: 80px 150px;
+}
+.text8{
+    font-size: 50px;
+    font-weight: 600;
+    text-align: center;
+}
+.text9{
+    text-align: center;
+    margin-top: 40px;
+    font-size: 23px;
+    color: #292929;
+}
+.span1{
+    margin-left: 40px;
+}
+.span2{
+    color: white;
+    padding: 7px 10px;
+    margin-left: 40px;
+     border-radius: 8px;
+    background-color: #363636;
+}
+.text10{
+    font-size: 25px;
+    margin-top: 10px;
+    font-weight: 550;
+}
+.text11{
+    font-size: 20px;
+    margin-top: 6px;
+    color: rgb(194, 194, 194);
+}
+.text12{
+    font-size: 30px;
+    margin-top: 8px;
+}
+.flex3{
+    margin-top: 60px;
+    display: flex;
+    justify-content: space-around;
+}
+.flex4{
+    margin-top: 70px;
+    display: flex;
+    justify-content: space-around;
+}
